@@ -519,6 +519,10 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - [yamcp](https://github.com/hamidra/yamcp) - A Model Context Workspace Manager. Oraganize your MCP servers in local workspaces (coding, design, research, ...), scan, monitor, and integrate each workspace with AI apps via a unified CLI.
 - [ToolHive](https://github.com/StacklokLabs/toolhive) - A lightweight utility designed to simplify the deployment and management of MCP servers, ensuring ease of use, consistency, and security through containerization.
 
+### Evaluation & Benchmarking
+
+- [mcp-arena](https://github.com/0718lol/mcp-arena) - Zero-dependency AI Agent & MCP evaluation engine with stateful world grading, `pass^k` stability trials, a built-in JSON-RPC 2.0 stdio MCP server, and a click-to-replay failure trace leaderboard.
+
 <br />
 
 Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contribute.
